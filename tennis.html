@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tennis | Kaiden Sakamoto</title>
+
+<link href="tennis.css" rel="stylesheet" type="text/css">
+</head>
+
+<body>
+
+<div id="page-header">
+  <h1>Tennis</h1>
+  <p>A passion for the sport, the strategy, and the legends of the game.</p>
+</div>
+
+<div id="top-nav">
+  <a href="index.html">← Home (Professional Page)</a>
+  <a href="#about-tennis">About</a>
+  <a href="#nadal">Nadal</a>
+  <a href="#video-section">Video</a>
+  <a href="#grand-slams">Grand Slams</a>
+  <a href="#tableau-section">Stats</a>
+  <a href="#app-section">Tennis App</a>
+</div>
+
+<div id="main-content">
+
+  <div class="section-block anchor-target" id="about-tennis">
+    <h2>Why I Love Tennis</h2>
+
+    <p>
+      Tennis is more than just a sport — it's a test of mental strength, physical endurance, and strategy.
+      Every point is earned, not given. That pressure makes the game incredible to watch and play.
+    </p>
+
+    <img
+      class="tennis-img"
+      src="assets/img/tennis_racket_and_ball.jpg"
+      alt="Tennis racket and ball"
+      width="480"
+    />
+  </div>
+
+  <div class="section-block anchor-target" id="nadal">
+    <h2>Rafael Nadal: The King of Clay</h2>
+
+    <p>
+      Rafael Nadal is one of the greatest tennis players of all time, known for his dominance on clay courts
+      and unmatched intensity on every point.
+    </p>
+
+    <ol>
+      <li>
+        <strong>Career highlights:</strong>
+        <ul>
+          <li>22 Grand Slam titles</li>
+          <li>14 French Open titles</li>
+          <li>Olympic Gold Medalist</li>
+        </ul>
+      </li>
+
+      <li>
+        <strong>Playing style:</strong>
+        <ul>
+          <li>Powerful topspin forehand</li>
+          <li>Elite defense and movement</li>
+          <li>Extreme mental toughness</li>
+        </ul>
+      </li>
+
+      <li>
+        <strong>Legacy:</strong>
+        <ul>
+          <li>One of the greatest athletes in sports history</li>
+          <li>Dominated clay courts for nearly two decades</li>
+        </ul>
+      </li>
+    </ol>
+  </div>
+
+</div>
+
+<div id="video-section" class="section-block anchor-target">
+  <h2>Nadal in Action</h2>
+
+  <p>Watch highlights of Rafael Nadal in action.</p>
+
+  <div class="video-container">
+<iframe width="560" height="315" 
+    src="https://www.youtube.com/embed/sg-AMwFga1A?si=ZgrLytFPbaFZrj6Z" 
+    title="YouTube video player" frameborder="0" 
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" 
+    allowfullscreen>
+</iframe>
+  </div>
+</div>
+
+<div class="section-block anchor-target" id="grand-slams">
+  <h2>The Four Grand Slams</h2>
+
+  <p>
+    Tennis has four major tournaments each year played on different surfaces.
+  </p>
+
+  <ol>
+    <li>Australian Open — Hard Court</li>
+    <li>French Open — Clay Court</li>
+    <li>Wimbledon — Grass Court</li>
+    <li>US Open — Hard Court</li>
+  </ol>
+
+  <img
+    class="tennis-img"
+    src="assets/img/all_grand_slams.jpg"
+    alt="All Grand Slams"
+    width="480"
+  />
+</div>
+
+<div class="section-block anchor-target" id="app-section">
+  <h2>Tennis Riddle Game</h2>
+
+  <p>Test your tennis knowledge with a fun riddle game.</p>
+
+  <a class="app-link" href="app.html">Play the Tennis Riddle Game →</a>
+</div>
+
+<div class="section-block anchor-target" id="tableau-section">
+  <h2>Big Three Grand Slam Wins — Interactive Data</h2>
+
+  <p>Explore the timeline of Grand Slam victories for Federer, Nadal, and Djokovic.</p>
+
+  <div class='tableauPlaceholder' id='viz1'>
+    <noscript>
+      <a href='https://public.tableau.com/views/BigThreeGrandSlamWins/BigThree'>
+        <img alt='Tableau' src='https://public.tableau.com/static/images/Bi/BigThreeGrandSlamWins/BigThree/1_rss.png' style='border: none' />
+      </a>
+    </noscript>
+
+    <object class='tableauViz'>
+      <param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' />
+      <param name='name' value='BigThreeGrandSlamWins/BigThree' />
+      <param name='tabs' value='no' />
+      <param name='toolbar' value='yes' />
+    </object>
+  </div>
+
+  <script>
+    var divElement = document.getElementById('viz1');
+    var vizElement = divElement.getElementsByTagName('object')[0];
+
+    vizElement.style.width = '100%';
+    vizElement.style.height = '600px';
+
+    var scriptElement = document.createElement('script');
+    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
+    vizElement.parentNode.insertBefore(scriptElement, vizElement);
+  </script>
+</div>
+
+<div id="page-footer">
+  <p>© 2025 Kaiden Sakamoto • BYU Accounting</p>
+
+  <p>
+    <a href="index.html">Back to Professional Page</a> |
+    <a href="app.html">Tennis Riddle Game</a>
+  </p>
+</div>
+
+</body>
+</html>

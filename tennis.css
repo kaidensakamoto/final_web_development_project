@@ -1,0 +1,89 @@
+
+body {
+    background-color: #6cab42c4; 
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    color: #333333; /* Font Color */
+    margin: 0;
+    padding: 0;
+}
+
+/* 2. Positioning Div #1: The Header */
+#page-header {
+    background-color: #2e5799; /* Tennis blue */
+    color: white; /* Font Color */
+    text-align: center;
+    padding: 40px 20px;
+    margin-bottom: 0;
+}
+
+/* 3. Positioning Div #2: The Navigation Bar */
+#top-nav {
+    background-color: #1a365d;
+    padding: 15px;
+    text-align: center;
+    position: sticky; /* Keeps it at the top when scrolling */
+    top: 0;
+    z-index: 100;
+}
+
+#top-nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    font-family: 'Georgia', serif; /* Second Font Family */
+}
+
+#top-nav a:hover {
+    color: #f1c40f; /* Tennis ball yellow on hover */
+}
+
+/* 4. Positioning Div #3: The Main Content Container */
+#main-content {
+    max-width: 900px;
+    margin: 40px auto; /* Centers the content on the page */
+    padding: 40px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* 5. Additional style definitions */
+.section-block {
+    margin-bottom: 40px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #eef2f5;
+}
+
+.section-block h2 {
+    color: #2e5799;
+}
+
+/* Image Styling */
+.tennis-img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 20px auto;
+    border-radius: 4px;
+}
+
+/* Video Container Positioning */
+.video-container {
+    text-align: center;
+    margin: 20px 0;
+}
+
+/* Footer Styling */
+#page-footer {
+    background-color: #2e5799;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+#page-footer a {
+    color: #f1c40f;
+    text-decoration: none;
+}
